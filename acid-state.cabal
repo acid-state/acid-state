@@ -1,6 +1,7 @@
 Cabal-version:       1.18
 Name:                acid-state
 Version:             0.17.0
+x-revision:          1
 Synopsis:            Add ACID guarantees to any serializable Haskell data structure.
 Description:         Use regular Haskell data structures as your database and get stronger ACID guarantees than most RDBMS offer.
 Homepage:            https://github.com/acid-state/acid-state
@@ -12,8 +13,8 @@ Category:            Database
 Build-type:          Simple
 
 tested-with:
-  GHC == 9.14.1
-  GHC == 9.12.4
+  GHC == 9.14.2
+  GHC == 9.12.5
   GHC == 9.10.3
   GHC == 9.8.4
   GHC == 9.6.7
@@ -24,10 +25,6 @@ tested-with:
   GHC == 8.8.4
   GHC == 8.6.5
   GHC == 8.4.4
-  GHC == 8.2.2
-  -- cabal-3.12 cannot install dependency system-filepath any more in the GHC 8.0 environment
-  -- https://github.com/haskell/cabal/issues/10379
-  -- GHC == 8.0.2
 
 Extra-doc-files:
         CHANGELOG.md
@@ -75,7 +72,7 @@ Library
                      , filelock          >= 0.1.0.1
                      , filepath          >= 1.4.1.0
                      , mtl               >= 2.2.1
-                     , network           >= 2.6.3.1    && < 3.3
+                     , network           >= 2.6.3.1    && < 4.1
                      , network-bsd
                      , template-haskell  >= 2.11.0.0   && < 2.25
                      , th-expand-syns    >= 0.4.0.0
